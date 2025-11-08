@@ -1,0 +1,15 @@
+com\example\controller\DocenteController.class
+com\example\view\DocenteView$1.class
+com\example\model\Docente.class
+com\example\view\EstudianteForm.class
+com\example\view\EstudianteView$1.class
+com\example\MainApplication.class
+com\example\config\DBConfig.class
+com\example\model\Estudiante.class
+com\example\dao\DocenteDAO.class
+com\example\view\EstudianteView.class
+com\example\dao\EstudianteDAO.class
+com\example\view\DocenteForm.class
+com\example\view\DocenteView.class
+com\example\config\DatabaseConnection.class
+com\example\controller\EstudianteController.class
